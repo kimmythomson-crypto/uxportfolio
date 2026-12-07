@@ -4,23 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LLM-Powered Exhibitor Recommendations — Kim Sum Studio</title>
-<meta name="description" content="An LLM recommender that helps trade show visitors find the exhibitors they want to meet.">
-<link rel="canonical" href="https://kimsum.studio/projects/exhibitor-recommendations/">
-<meta property="og:type" content="website">
+<meta name="description" content="LLM-powered exhibitor recommendations for RX Global trade shows.">
+
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:title" content="LLM-Powered Exhibitor Recommendations — Kim Sum Studio">
-<meta property="og:description" content="An LLM recommender that helps trade show visitors find the exhibitors they want to meet.">
-<meta property="og:url" content="https://kimsum.studio/projects/exhibitor-recommendations/">
-<meta property="og:image" content="https://kimsum.studio/assets/img/og.png">
-<meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:description" content="LLM-powered exhibitor recommendations for RX Global trade shows.">
+<meta property="og:image" content="https://kimsum.studio/assets/og-image.png">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&amp;display=swap">
 <style>
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-regular.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/3cab5cb697eb12c7f403fc4a6bb69661.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/fe0449f004b0629fd08c79ea54c9bdfe.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/39abfb748065a67a415fa7953491a609.woff2) format("woff2");font-weight:700;font-display:swap}
 body{margin:0;background:#FFFFFF}
 a{color:#111111}a:hover{color:#B30505}
 .kss{font-family:Avenir,"Avenir Next","Nunito Sans","Helvetica Neue",Arial,sans-serif;color:#111111;background:#FFFFFF;-webkit-font-smoothing:antialiased}
@@ -59,6 +56,22 @@ a{color:#111111}a:hover{color:#B30505}
 .card2 p{margin:0;font-size:15px;line-height:1.55;color:#404040}
 .card2 .big{margin:0 0 8px;font-size:56px;line-height:1;font-weight:700;color:#B30505}
 .win{display:inline-block;margin-top:4px;padding:3px 10px;border-radius:999px;background:#B30505;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.04em}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.two .stage{height:100%;box-sizing:border-box;flex-direction:column;align-items:center;justify-content:space-between}
+.two h3{margin:0;font-size:20px;font-weight:600;color:#111111;align-self:flex-start}
+.two .stage p{margin:0;font-size:15px;line-height:1.55;color:#404040;align-self:flex-start}
+.persona .tag{margin:0;font-size:14px;color:#595959}
+.persona h4{margin:12px 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#595959;font-weight:600}
+.persona ul{margin:0;padding-left:18px;font-size:15px;line-height:1.55;color:#404040}
+.quote{margin:0;padding:56px 0;border-top:1px solid #E6E6E6;display:flex;flex-direction:column;gap:24px}
+.quote blockquote{margin:0;font-size:clamp(26px,3.4vw,44px);line-height:1.25;font-weight:400;color:#111111;max-width:1100px}
+.quote blockquote b{font-weight:700;color:#B30505}
+.quote figcaption{font-size:15px;color:#595959}
+.next-step{margin:4px 0 0;font-size:15px;line-height:1.5;color:#B30505;font-weight:600}
+.qs{margin:0;padding-left:20px;font-size:17px;line-height:1.65;color:#262626}
+.chrow{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;align-items:flex-start}
+.chrow img{width:120px;height:auto;border-radius:12px;border:1px solid #DADADA;display:block}
+@media (max-width:860px){.two{grid-template-columns:minmax(0,1fr)}.chrow img{width:100px}}
 @media (max-width:860px){
 .cs,.split,.flowbox{grid-template-columns:minmax(0,1fr)}
 .cs-t,.cs-m,.cs-full .cs-t,.cs-full .cs-m{grid-column:1 / -1}
@@ -74,22 +87,18 @@ main h1.disp{font-size:clamp(34px,9vw,60px)!important}
 .split-a,.split-b{grid-column:1 / -1}
 .imgs{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:860px){
-.row,.split,.flowbox{grid-template-columns:minmax(0,1fr)}
-main h1.disp{font-size:clamp(34px,9vw,64px)!important;overflow-wrap:anywhere}
-main a.disp[href^="mailto"]{font-size:clamp(22px,6.5vw,32px)!important}
-ul.row-b{grid-template-columns:minmax(0,1fr)!important}
-}
 </style>
+<style>@media (max-width:860px){.row,.hero,.flowbox,.cs,.split{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}.row>*,.hero>*,.flowbox>*,.cs>*,.split>*{grid-column:1 / -1!important}.cta{font-size:22px!important;flex-wrap:wrap}img,video{max-width:100%}.cards{grid-template-columns:minmax(0,1fr)!important}.card2 .big{font-size:44px!important}a.disp[href^="mailto"]{font-size:24px!important;overflow-wrap:anywhere}}</style>
 </head>
 <body>
 <div class="kss" style="min-height: 100vh; display: flex; flex-direction: column">
 <header class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid #E6E6E6">
 <a href="/" aria-label="Kim Sum Studio, home" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #111111">
-<span class="disp" style="display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase"><span>Kim Sum</span><img src="/assets/img/seal.webp" alt="" style="width: 30px; height: 30px; object-fit: contain"><span>Studio</span></span>
+<span class="disp" style="display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase"><span>Kim Sum</span><img src="/assets/a94264aa966d2b53896991518e3af85b.webp" alt="" style="width: 30px; height: 30px; object-fit: contain"><span>Studio</span></span>
 </a>
 <nav aria-label="Main" style="display: flex; gap: 32px">
 <a class="navlink disp" href="/projects/" aria-current="page">Projects</a>
+<a class="navlink disp" href="/academy/">Academy</a>
 <a class="navlink disp" href="/about/">About</a>
 </nav>
 </header>
@@ -113,22 +122,77 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 72px">
-<section class="cs" aria-labelledby="l-idea">
+<section class="cs" aria-labelledby="l-problem">
 <div class="cs-t">
-<p class="eyebrow">The idea</p>
-<h2 id="l-idea" class="disp">Recommendations based on what visitors actually need</h2>
-<p class="body">RX Global runs 250+ shows a year, and for visitors the number one goal is making connections. But shows are big and busy, few people plan ahead, and recommendations relied on registration data that exhibitors often filled in poorly.</p>
-<p class="body">An LLM recommender matches exhibitors by meaning, not keywords, from two sources: what visitors say they need, and how they move around the show.</p>
+<p class="eyebrow">The problem</p>
+<h2 id="l-problem" class="disp">Visitors come to connect, then miss the people they came for</h2>
+<p class="body">RX Global runs 250+ shows a year, mostly B2B, and the number one reason people visit is to make connections. Yet visitors regularly miss the exhibitors most relevant to them.</p>
+<ul class="qs">
+<li>Shows are large and busy</li>
+<li>Most visitors don’t plan their visit</li>
+<li>Interesting exhibitors get missed</li>
+<li>Existing recommendations relied on registration data supplied by exhibitors, which was often unreliable</li>
+</ul>
 </div>
 <div class="cs-m">
-<figure class="stage" style="flex-direction: column; align-items: center"><img src="/assets/img/llm-exhibitor-finder.webp" alt="Exhibitor Finder on a laptop: a welcome screen summarising the visitor’s registration details, with a box to describe what they are looking for" style="width: 100%; max-width: 720px; height: auto; display: block"><figcaption style="max-width: none">Exhibitor Finder: visitors describe what they’re looking for in plain language.</figcaption></figure>
+<figure style="margin: 0"><img src="/assets/9df8e64398e8f23dd944075b916d2359.webp" alt="A crowded trade show aisle seen from above" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px; display: block; filter: grayscale(1)"></figure>
 </div>
 </section>
-<section class="cs cs-full" aria-labelledby="l-research">
+<section class="cs cs-full" aria-labelledby="l-idea">
+<div class="cs-t">
+<p class="eyebrow">The idea</p>
+<h2 id="l-idea" class="disp">Recommendations based on meaning, not keywords</h2>
+<p class="body">An LLM recommender matches visitors to exhibitors by what they mean, not just the words they use. Two moments at a show offered a way in.</p>
+</div>
+<div class="cs-m two">
+<div class="stage">
+<h3 class="disp">Stated need</h3>
+<p>The visitor tells the tool what they’re looking for, in their own words.</p>
+<img src="/assets/33d6501fbcd92282d8fa602c2f4268c8.webp" alt="Exhibitor Finder on a laptop, showing the visitor’s registration details and a box to describe what they’re looking for" style="width: 100%; max-width: 520px; height: auto; display: block">
+</div>
+<div class="stage">
+<h3 class="disp">Behaviour-based</h3>
+<p>Recommendations drawn from where visitors go and what they scan, using data from the show’s navigation tool.</p>
+<img src="/assets/b939bca5523ef9fd1c279c6221f4fda3.webp" alt="Two phones in the Maps tool: ‘More like Tybori group Inc.’ recommendations and the same exhibitor pinned on the floor plan" style="width: 100%; max-width: 300px; height: auto; display: block">
+</div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="l-personas">
+<div class="cs-t">
+<p class="eyebrow">Who it’s for</p>
+<h2 id="l-personas" class="disp">Three kinds of trade show visitor</h2>
+</div>
+<div class="cs-m cards">
+<div class="card2 persona"><p class="n disp">The Explorer</p><h3>Unplanned visitor</h3><p class="tag">10–20% of visitors</p><h4>Goals</h4><ul><li>Discover unexpected exhibitors and suppliers</li><li>Make 3–5 quality connections</li><li>Leave with leads to follow up</li></ul><h4>Pain points</h4><ul><li>Overwhelmed by the size of the show</li><li>Directory recommendations feel generic</li><li>No time to research in advance</li></ul></div>
+<div class="card2 persona"><p class="n disp">The Hunter</p><h3>Goal-directed visitor</h3><p class="tag">10–30% of visitors</p><h4>Goals</h4><ul><li>Find a specific product or service</li><li>Compare 2–3 solutions quickly</li><li>Shortlist before the show</li></ul><h4>Pain points</h4><ul><li>Keyword search returns results that are too broad</li><li>Map navigation is confusing</li><li>Limited time before and at the show</li></ul></div>
+<div class="card2 persona"><p class="n disp">The Networker</p><h3>Relationship-focused visitor</h3><p class="tag">30–60% of visitors</p><h4>Goals</h4><ul><li>Meet peers and potential partners</li><li>Reconnect with known contacts</li><li>Expand their professional network</li></ul><h4>Pain points</h4><ul><li>Hard to judge relevance from company names alone</li><li>Registration data doesn’t reflect their current role</li><li>Missed connections after the show</li></ul></div>
+</div>
+</section>
+<section class="cs" aria-labelledby="l-research">
 <div class="cs-t">
 <p class="eyebrow">Research</p>
-<h2 id="l-research" class="disp">Rated on the show floor</h2>
-<p class="body">At two live events, visitors rated each recommendation out of 10 on three pillars. All three cleared the target of 6.</p>
+<h2 id="l-research" class="disp">Asking visitors on the show floor</h2>
+<p class="body">There was no point designing a polished interface before knowing how people would actually ask for recommendations. At Oceanology International and the National Hardware Show, interviewers captured visitors’ requests in a basic interface and fed them into a spreadsheet for analysis after the show.</p>
+<ul class="qs">
+<li>How much guidance do visitors need?</li>
+<li>Can they write a good prompt on a busy show floor?</li>
+<li>How much depends on their tech literacy?</li>
+</ul>
+<p class="body">Visitors then rated each recommendation out of 10 on three pillars: credibility, enlightenment and explainability.</p>
+</div>
+<div class="cs-m">
+<div class="stage" style="align-items: center; gap: 28px; flex-wrap: wrap">
+<figure style="flex: 0 0 220px"><img src="/assets/5cd66456b8c42823620262b4187d1722.webp" alt="Kimmy, in a shark suit, talking with two visitors beside an exhibitor stand at Oceanology International" style="width: 220px; height: auto; border-radius: 14px; display: block"><figcaption style="max-width: 220px"><b>1. Ask</b>Talking to visitors on the show floor at Oceanology International (in a shark suit, to draw them in).</figcaption></figure>
+<span aria-hidden="true" style="font-size: 32px; color: #B30505">→</span>
+<figure style="flex: 1 1 380px; min-width: 0"><img src="/assets/7ccc4278e8a67d9bd8a004023bfd394d.webp" alt="The research interface on a laptop: fields for company name, job title and free text such as ‘unmanned surface vehicles’, with a table of recommended exhibitors, scores and stand numbers below" style="width: 100%; height: auto; display: block"><figcaption style="max-width: none"><b>2. Capture</b>Each request typed into the research interface, with the recommendations and visitors’ comments logged for analysis.</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="l-ratings">
+<div class="cs-t">
+<p class="eyebrow">Results</p>
+<h2 id="l-ratings" class="disp">Rated well above target</h2>
+<p class="body">All three pillars cleared the target of 6.</p>
 </div>
 <div class="cs-m">
 <div class="cards">
@@ -136,6 +200,49 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 <div class="card2"><p class="big disp">7.7</p><h3>Enlightenment</h3><p>Helped visitors discover new and unknown exhibitors. 23 ratings, median 9.</p></div>
 <div class="card2"><p class="big disp">8.2</p><h3>Explainability</h3><p>The reason for each recommendation was clear. 24 ratings, median 8.5.</p></div>
 </div>
+</div>
+</section>
+<figure class="quote">
+<blockquote class="disp">“I’d love to ask it, <b>‘I wanna talk to DMCs in tech’</b>, <b>‘DMCs in India’</b> or <b>‘I am looking to set up meetings with this company’</b>, and it would just set it up for me, or show me suggestions on a floor plan, or introduce me, without downloading apps or anything.”</blockquote>
+<figcaption>Visitor at In-Cosmetics, Paris, 2024 · user interview</figcaption>
+</figure>
+<section class="cs cs-full" aria-labelledby="l-insights">
+<div class="cs-t">
+<p class="eyebrow">Key insights</p>
+<h2 id="l-insights" class="disp">What the interviews taught us</h2>
+<p class="body">Alongside the ratings, four learnings shaped the next round of design.</p>
+</div>
+<div class="cs-m cards cards4">
+<div class="card2"><p class="n disp">01</p><h3>Keywords</h3><p>Visitors are primed for Google-style keyword searches and expect simple, conversational queries.</p><p class="next-step">Next: generate follow-up questions.</p></div>
+<div class="card2"><p class="n disp">02</p><h3>Diversity</h3><p>Recommendations need to balance relevance with novelty.</p><p class="next-step">Next: diversify the recommendation candidates.</p></div>
+<div class="card2"><p class="n disp">03</p><h3>“I’m not looking for…”</h3><p>Negative queries are hard to get right, but visitors often want to say what they don’t want.</p><p class="next-step">Next: use metadata and intelligent filters.</p></div>
+<div class="card2"><p class="n disp">04</p><h3>Poor data source</h3><p>Exhibitors aren’t good at describing themselves when they register, which hurts recommendation quality.</p><p class="next-step">Next: extract structured data from exhibitors’ marketing materials.</p></div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="l-lexis">
+<div class="cs-t">
+<p class="eyebrow">Collaboration as research</p>
+<h2 id="l-lexis" class="disp">Learning from Lexis+ AI</h2>
+<p class="body">I worked with the team behind Lexis+ AI at sister company LexisNexis, sharing research findings and reviewing designs together. Six principles for designing with AI came out of it.</p>
+</div>
+<div class="cs-m cards">
+<div class="card2"><p class="n disp">01</p><h3>Make the product clear and understandable</h3></div>
+<div class="card2"><p class="n disp">02</p><h3>Give control through alternatives and options</h3></div>
+<div class="card2"><p class="n disp">03</p><h3>Be helpful</h3></div>
+<div class="card2"><p class="n disp">04</p><h3>Keep a human in the loop: enable, don’t replace</h3></div>
+<div class="card2"><p class="n disp">05</p><h3>Don’t pretend to be human</h3></div>
+<div class="card2"><p class="n disp">06</p><h3>Three is the magic number: more tasks than that overwhelms people</h3></div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="l-ml">
+<div class="cs-t">
+<p class="eyebrow">Early iterations</p>
+<h2 id="l-ml" class="disp">Trying machine learning, and letting it go</h2>
+<p class="body">Early concepts refined recommendations from the stands a visitor had already visited, and tested a rating system that would let the model learn preferences. Further experiments ruled it out: user data couldn’t be stored, and our Data Science Lead estimated a visitor would need to rate around 100 suppliers before the model could learn their taste.</p>
+</div>
+<div class="cs-m two">
+<figure class="stage" style="margin: 0"><img src="/assets/07561560c84280ee0188be8a8f20a3fa.webp" alt="Supplier Match concept on tablets for the PGA Show, asking visitors to choose the three most relevant suppliers they had visited" style="width: 100%; height: auto; display: block"><figcaption style="max-width: none">Supplier Match for the PGA Show, built around the ‘three is the magic number’ principle.</figcaption></figure>
+<figure class="stage" style="margin: 0"><img src="/assets/fddb8b3ef3e0a7aa1e40d8b78b0a1490.webp" alt="Two phone screens of a web app where visitors give suppliers a thumbs up or down and a star rating" style="width: 100%; max-width: 360px; height: auto; display: block"><figcaption style="max-width: none">A rating web app for Offshore Europe, to train the model on each visitor’s preferences.</figcaption></figure>
 </div>
 </section>
 <section class="cs" aria-labelledby="l-test">
@@ -146,21 +253,65 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 </div>
 <div class="cs-m">
 <div class="stage">
-<figure><img class="phone" src="/assets/img/llm-summary-directory.webp" alt="Format A: long paragraphs taken from each exhibitor’s own directory listing"><figcaption><b>A</b>The exhibitor’s own directory text</figcaption></figure>
-<figure><img class="phone" src="/assets/img/llm-summary-claude.webp" alt="Format B: shorter AI-written paragraphs tailored to the visitor"><figcaption><b>B</b>Summary by Claude, using a data scientist’s prompt</figcaption></figure>
-<figure><img class="phone" src="/assets/img/llm-summary-bullets.webp" alt="Format C: three short bullet points per exhibitor"><figcaption><b>C</b>Bullet points by Co-Pilot <span class="win">Winning format</span></figcaption></figure>
+<figure><img class="phone" src="/assets/666070a67419f26ad4386fdaa6cba3c0.webp" alt="Format A: long paragraphs taken from each exhibitor’s own directory listing"><figcaption><b>A</b>The exhibitor’s own directory text</figcaption></figure>
+<figure><img class="phone" src="/assets/82c01f3c711959c46d42d6022077a3a5.webp" alt="Format B: shorter AI-written paragraphs tailored to the visitor"><figcaption><b>B</b>Summary by Claude, using a data scientist’s prompt</figcaption></figure>
+<figure><img class="phone" src="/assets/cbaad5ab8cafb447ecd9e8f6db802517.webp" alt="Format C: three short bullet points per exhibitor"><figcaption><b>C</b>Bullet points by Co-Pilot <span class="win">Winning format</span></figcaption></figure>
 </div>
 </div>
 </section>
-<section class="cs" aria-labelledby="l-roll">
+<section class="cs cs-full" aria-labelledby="l-channel">
 <div class="cs-t">
-<p class="eyebrow">Roll-out</p>
-<h2 id="l-roll" class="disp">Finding the right channel</h2>
-<p class="body">Visitors liked the recommendations, but at the show they didn’t want another app, and before it they were already swamped by show emails.</p>
-<p class="body">Behaviour-based recommendations found their home in Maps, the navigation tool used by 100+ RX shows since mid-2024. The model also powers paid VIP matchmaking as part of the ‘At Show Experience’, with roll-out across all shows planned from July 2026.</p>
+<p class="eyebrow">Channel testing</p>
+<h2 id="l-channel" class="disp">A great model, but where do visitors meet it?</h2>
+<p class="body">At Infosecurity Europe, we asked visitors whether they’d use Exhibitor Finder through the channels they already have, or inside existing show products.</p>
 </div>
-<div class="cs-m">
-<figure class="stage" style="flex-direction: column; align-items: center"><img src="/assets/img/llm-maps-phones.webp" alt="Two phones showing Maps: a list of exhibitors similar to one the visitor viewed, and a floor plan pinpointing them" style="width: 100%; max-width: 380px; height: auto; display: block"><figcaption style="max-width: none">Recommendations inside Maps, linked to the floor plan.</figcaption></figure>
+<div class="cs-m two">
+<div class="stage">
+<h3 class="disp">Apps visitors already use</h3>
+<div class="chrow">
+<img src="/assets/a2a2fb35a60bc0eec8faa176f77f979c.webp" alt="Exhibitor Finder as a Teams chat in the chat list">
+<img src="/assets/56cfaa2b8a57ce9ad1b27f874d08116a.webp" alt="Exhibitor Finder in WhatsApp, asking whether the visitor is looking for an exhibitor or a product">
+<img src="/assets/06a0b0f854f6fd20ae0fcc2b6b9d434f.webp" alt="Exhibitor Finder in WhatsApp, returning three recommended exhibitors with stand numbers">
+</div>
+<p>Visitors liked Teams and email best: work tools that felt secure, especially at a cybersecurity show.</p>
+</div>
+<div class="stage">
+<h3 class="disp">Existing show products</h3>
+<div class="chrow">
+<img src="/assets/8755c19d0b854ed45f06480032f625de.webp" alt="Exhibitor Finder as a tile in the show website’s toolkit">
+<img src="/assets/ed2262b0d78d2f8cba876ed86e54aa12.webp" alt="Colleqt, the show’s badge-scanning bag, offering ‘See more like CyberLock’">
+<img src="/assets/465d91aaf9be3359e64cf324e21c80fd.webp" alt="Phone lock screen with Exhibitor Finder notifications from Messages, WhatsApp and email">
+</div>
+<p>Visitors welcomed this as less invasive and more in their control, though few knew Colleqt existed.</p>
+</div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="l-roll">
+<div class="cs-t">
+<p class="eyebrow">Impact and roll-out</p>
+<h2 id="l-roll" class="disp">Where it landed</h2>
+</div>
+<div class="cs-m two">
+<div class="stage">
+<h3 class="disp">Exhibitor Finder</h3>
+<p>Visitors liked the recommendations, but didn’t want to spend time on their phones during the show and were already swamped by show emails beforehand. The model found success in paid VIP matchmaking and the ‘At Show Experience’ offer, with roll-out across all shows planned from July 2026.</p>
+<img src="/assets/b67757050f3f7aa89440fbc5ff253fe3.webp" alt="The final Exhibitor Finder design on two laptops and two phones" style="width: 100%; height: auto; border-radius: 12px; display: block">
+</div>
+<div class="stage">
+<h3 class="disp">Maps integration</h3>
+<p>Easy to integrate and heavily used in early experiments, behaviour-based recommendations were adopted into Maps, the navigation tool used by 100+ RX shows, and have been offered since mid-2024.</p>
+<img src="/assets/b939bca5523ef9fd1c279c6221f4fda3.webp" alt="Two phones in Maps: recommended exhibitors and their location on the floor plan" style="width: 100%; max-width: 300px; height: auto; display: block">
+</div>
+</div>
+</section>
+<section class="cs" aria-labelledby="l-next">
+<div class="cs-t">
+<p class="eyebrow">What came next</p>
+<h2 id="l-next" class="disp">Exhibitor Match for VIP buyers</h2>
+<p class="body">Exhibitor Finder was repurposed to connect high-value visitors who subscribe to VIP programmes at certain shows, starting with the National Hardware Show’s VIP Buyer Program. It turns a visitor’s goals into a personal itinerary of exhibitor meetings.</p>
+</div>
+<div class="cs-m" style="display: flex; flex-direction: column; gap: 24px">
+<figure class="stage" style="margin: 0"><img src="/assets/c3b0f18d1e951c254b2fe09401f8cb7e.webp" alt="NHS Exhibitor Match welcome screen for a VIP visitor, asking what they plan to do at the show, with options to generate a show objective or see an example itinerary" style="width: 100%; height: auto; display: block"></figure>
 </div>
 </section>
 </div>

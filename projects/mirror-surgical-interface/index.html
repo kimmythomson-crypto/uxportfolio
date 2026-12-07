@@ -4,23 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mirrOR Surgical Interface Redesign — Kim Sum Studio</title>
-<meta name="description" content="Simplifying a live-streaming interface used during surgery, down to six core controls.">
-<link rel="canonical" href="https://kimsum.studio/projects/mirror-surgical-interface/">
-<meta property="og:type" content="website">
+<meta name="description" content="Redesigning the mirrOR surgical telepresence interface for Rods & Cones.">
+
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:title" content="mirrOR Surgical Interface Redesign — Kim Sum Studio">
-<meta property="og:description" content="Simplifying a live-streaming interface used during surgery, down to six core controls.">
-<meta property="og:url" content="https://kimsum.studio/projects/mirror-surgical-interface/">
-<meta property="og:image" content="https://kimsum.studio/assets/img/og.png">
-<meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:description" content="Redesigning the mirrOR surgical telepresence interface for Rods & Cones.">
+<meta property="og:image" content="https://kimsum.studio/assets/og-image.png">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&amp;display=swap">
 <style>
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-regular.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/3cab5cb697eb12c7f403fc4a6bb69661.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/fe0449f004b0629fd08c79ea54c9bdfe.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/39abfb748065a67a415fa7953491a609.woff2) format("woff2");font-weight:700;font-display:swap}
 body{margin:0;background:#FFFFFF}
 a{color:#111111}a:hover{color:#B30505}
 .kss{font-family:Avenir,"Avenir Next","Nunito Sans","Helvetica Neue",Arial,sans-serif;color:#111111;background:#FFFFFF;-webkit-font-smoothing:antialiased}
@@ -74,22 +71,18 @@ main h1.disp{font-size:clamp(34px,9vw,60px)!important}
 .split-a,.split-b{grid-column:1 / -1}
 .imgs{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:860px){
-.row,.split,.flowbox{grid-template-columns:minmax(0,1fr)}
-main h1.disp{font-size:clamp(34px,9vw,64px)!important;overflow-wrap:anywhere}
-main a.disp[href^="mailto"]{font-size:clamp(22px,6.5vw,32px)!important}
-ul.row-b{grid-template-columns:minmax(0,1fr)!important}
-}
 </style>
+<style>@media (max-width:860px){.row,.hero,.flowbox,.cs,.split{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}.row>*,.hero>*,.flowbox>*,.cs>*,.split>*{grid-column:1 / -1!important}.cta{font-size:22px!important;flex-wrap:wrap}img,video{max-width:100%}.cards{grid-template-columns:minmax(0,1fr)!important}.card2 .big{font-size:44px!important}a.disp[href^="mailto"]{font-size:24px!important;overflow-wrap:anywhere}}</style>
 </head>
 <body>
 <div class="kss" style="min-height: 100vh; display: flex; flex-direction: column">
 <header class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid #E6E6E6">
 <a href="/" aria-label="Kim Sum Studio, home" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #111111">
-<span class="disp" style="display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase"><span>Kim Sum</span><img src="/assets/img/seal.webp" alt="" style="width: 30px; height: 30px; object-fit: contain"><span>Studio</span></span>
+<span class="disp" style="display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase"><span>Kim Sum</span><img src="/assets/a94264aa966d2b53896991518e3af85b.webp" alt="" style="width: 30px; height: 30px; object-fit: contain"><span>Studio</span></span>
 </a>
 <nav aria-label="Main" style="display: flex; gap: 32px">
 <a class="navlink disp" href="/projects/" aria-current="page">Projects</a>
+<a class="navlink disp" href="/academy/">Academy</a>
 <a class="navlink disp" href="/about/">About</a>
 </nav>
 </header>
@@ -113,6 +106,26 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 72px">
+<section class="cs" aria-labelledby="r-about">
+<div class="cs-t">
+<p class="eyebrow">The client</p>
+<h2 id="r-about" class="disp">Rods &amp; Cones</h2>
+<p class="body">Rods &amp; Cones develops surgical telepresence technology that enables remote collaboration during live surgeries. Over my time there I designed across its product family: the mirrOR streaming platform, the remote expert interface and the mobile app.</p>
+</div>
+<div class="cs-m">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img class="shot" src="/assets/eaaf93d217b24538f523612209eb81e5.webp" alt="Three Rods &amp; Cones products: mirrOR on a laptop, the remote expert interface on a larger laptop, and the mobile app on two phones" style="border-radius: 16px"><figcaption style="font-size: 14px; line-height: 1.5; color: #595959">Some of the products I designed for Rods &amp; Cones.</figcaption></figure>
+</div>
+</section>
+<section class="cs" aria-labelledby="r-product">
+<div class="cs-t">
+<p class="eyebrow">The product</p>
+<h2 id="r-product" class="disp">mirrOR</h2>
+<p class="body">mirrOR is a live streaming platform used during surgical procedures. It connects operating theatres to remote experts via smart glasses, so surgeons can share their point of view in real time while receiving guidance, annotations and support from specialists anywhere in the world.</p>
+</div>
+<div class="cs-m">
+<img src="/assets/fed6034b6054e716612a5eb2e74e45f2.webp" alt="A surgeon in scrubs and mask wearing smart glasses with a small camera mounted at the side" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 16px; display: block">
+</div>
+</section>
 <section class="cs" aria-labelledby="r-problem">
 <div class="cs-t">
 <p class="eyebrow">The problem</p>
@@ -121,38 +134,69 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 <p class="body">The brief: simplify the interface without losing functionality.</p>
 </div>
 <div class="cs-m">
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img class="shot" src="/assets/img/mirror-before-ui.webp" alt="The original mirrOR interface: the surgical feed with stacked camera panels on the right and a long toolbar of small icons along the bottom"><figcaption style="font-size: 14px; line-height: 1.5; color: #595959">Before: controls and camera panels competing with the surgical feed.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img class="shot" src="/assets/faf623e65ab200f9a041b18952146226.webp" alt="The original mirrOR interface: the surgical feed with stacked camera panels on the right and a long toolbar of small icons along the bottom"><figcaption style="font-size: 14px; line-height: 1.5; color: #595959">Before: controls and camera panels competing with the surgical feed.</figcaption></figure>
 </div>
 </section>
-<section class="cs" aria-labelledby="r-research">
+<section class="cs cs-full" aria-labelledby="r-research">
 <div class="cs-t">
 <p class="eyebrow">Research</p>
 <h2 id="r-research" class="disp">Listening to the people in the room</h2>
-<p class="body">Six interviews across three groups: surgeons, the customer service agents who join live calls to troubleshoot, and product managers. All three said the same thing. The interface held far more controls than a live procedure ever needed, and users worked around features they never touched to reach the five or six they relied on.</p>
-<p class="body">An icon recognition test on the existing set, especially the smart glasses controls, showed which icons were understood at a glance and which caused hesitation.</p>
+<p class="body">I ran six interviews across three groups: surgeons, the primary users; customer service agents, who join live calls to troubleshoot in real time; and product managers. All three said the same thing. The interface held far more controls than a live procedure ever needed, and users worked around features they never touched to reach the five or six they relied on every time.</p>
+<p class="body">I also ran an icon recognition test on the existing set, especially the smart glasses controls, to find which icons were understood at a glance and which caused hesitation or confusion.</p>
+</div>
+<div class="cs-m">
+<div class="stage" style="background: #1E1E1E; align-items: center; gap: 40px; padding: 40px">
+<figure style="flex: 1 1 520px; min-width: 0"><img src="/assets/fe7e034d00db66518983cbea65b1110b.webp" alt="The old bottom toolbar: a long row of small, unlabelled icons for image, sound, glasses and call controls" style="width: 100%; height: auto; border-radius: 12px; display: block"><figcaption style="color: #D9D9D9; max-width: none">The function of some buttons was unclear.</figcaption></figure>
+<figure style="flex: 0 0 auto"><img src="/assets/de54e296fd56c799ed388b79d4fbba4b.webp" alt="The old interactive toolbox: a narrow vertical strip of icons at the edge of the video" style="height: 300px; width: auto; display: block"><figcaption style="color: #D9D9D9">The interactive toolbox was easily lost and distracting.</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="cs" aria-labelledby="r-insight">
+<div class="cs-t">
+<p class="eyebrow">Insight</p>
+<h2 id="r-insight" class="disp">Less isn’t just more, it’s safer</h2>
+<p class="body">In a high-pressure, high-stakes environment, visual noise isn’t just an inconvenience. It’s a risk. Every unnecessary element on screen is a potential point of hesitation, at a moment when hesitation costs time.</p>
+<p class="body">The redesign needed to surface the essentials and get everything else out of the way, without removing it entirely.</p>
 </div>
 <div class="cs-m">
 <div class="stage" style="flex-direction: column; align-items: flex-start; gap: 16px; padding: 48px">
 <p class="disp" style="margin: 0; font-size: 160px; line-height: .9; font-weight: 700; color: #B30505">6</p>
 <p style="margin: 0; font-size: 20px; line-height: 1.4; font-weight: 600; color: #111111">The maximum number of icons on screen during surgery</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #404040; max-width: 560px">In a high-pressure, high-stakes environment, visual noise isn’t just an inconvenience. It’s a risk. Every unnecessary element is a potential point of hesitation, at a moment when hesitation costs time.</p>
 </div>
 </div>
 </section>
-<section class="cs cs-full" aria-labelledby="r-changed">
+<section class="cs cs-full" aria-labelledby="r-toolbar">
 <div class="cs-t">
-<p class="eyebrow">The redesign</p>
-<h2 id="r-changed" class="disp">What changed and why</h2>
+<p class="eyebrow">What changed · 01</p>
+<h2 id="r-toolbar" class="disp">The bottom toolbar</h2>
+<p class="body">Stripped back to the six core controls needed during a live call: zoom, inclination, focus, exposure, contrast and pointer.</p>
 </div>
-<div class="cs-m" style="display: flex; flex-direction: column; gap: 24px">
-<div class="cards">
-<div class="card2"><h3>The bottom toolbar</h3><p>Stripped back to the six controls needed during a live call: zoom, inclination, focus, exposure, contrast and pointer.</p></div>
-<div class="card2"><h3>Secondary controls and cameras</h3><p>Secondary controls moved to a collapsible side panel. Extra camera feeds became collapsible thumbnail strips, visible without pulling focus from the main view.</p></div>
-<div class="card2"><h3>The interaction toolbox</h3><p>A slide-in panel keeps collaboration and annotation tools on demand, leaving the main canvas clean.</p></div>
+<div class="cs-m">
+<figure style="margin: 0"><img class="shot" src="/assets/194313fbb5919cd9c780b90a664612e7.webp" alt="The redesigned interface with a short toolbar of six controls centred under the surgical feed" style="border-radius: 16px"></figure>
 </div>
-<div class="stage" style="align-items: stretch; flex-wrap: nowrap; padding: 32px">
-<img src="/assets/img/mirror-after-ui.webp" alt="The redesigned interface: a large surgical feed, six controls in the bottom toolbar, camera thumbnails along the bottom and the interaction toolbox open on the right" style="flex: 4 1 0; min-width: 0; width: 100%; height: auto; border-radius: 10px; display: block; align-self: center">
-<img src="/assets/img/mirror-side-panel.webp" alt="The side navigation panel, extended, listing secondary controls such as add image source, screen layout presets, web cam, screen share and volume" style="flex: 1 1 0; min-width: 0; width: 100%; height: auto; border-radius: 10px; display: block; align-self: center">
+</section>
+<section class="cs cs-full" aria-labelledby="r-secondary">
+<div class="cs-t">
+<p class="eyebrow">What changed · 02</p>
+<h2 id="r-secondary" class="disp">Secondary controls and cameras</h2>
+<p class="body">Secondary controls moved to a collapsible side panel, there when needed and out of sight when not. The extra camera feeds, previously stacked as full panels competing with the main view, became collapsible thumbnails, keeping context visible without pulling focus from the primary feed.</p>
+</div>
+<div class="cs-m" style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 24px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img class="shot" src="/assets/7a1b5feea4dbf26e1353f2e1d39fc7a9.webp" alt="Before: three camera feeds stacked as full panels beside the main view, highlighted in yellow"><figcaption style="font-size: 14px; line-height: 1.5; color: #595959">Before: stacked camera panels.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img class="shot" src="/assets/ae49aae02c97e6bb99ef8eccc8c94a9d.webp" alt="After: one small camera thumbnail at the top right and collapsed feeds along the bottom, giving the main view more room"><figcaption style="font-size: 14px; line-height: 1.5; color: #595959">After: collapsible thumbnails.</figcaption></figure>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="r-toolbox">
+<div class="cs-t">
+<p class="eyebrow">What changed · 03</p>
+<h2 id="r-toolbox" class="disp">The interaction toolbox</h2>
+<p class="body">A contextual toolbox slides in from the side, keeping the main canvas clean while giving users collaboration and annotation tools on demand.</p>
+</div>
+<div class="cs-m">
+<div class="stage" style="align-items: flex-end; gap: 32px">
+<figure><img src="/assets/283ab70fe7c1b842dc5183bdee5c6dbd.webp" alt="The side panel collapsed to a narrow strip of icons" style="height: 420px; width: auto; border-radius: 10px; display: block"><figcaption><b>Collapsed</b></figcaption></figure>
+<figure><img src="/assets/f1f1cd8c1329603e42e02af8f3263003.webp" alt="The side panel extended, with labels such as interaction toolbox, add image source, screen layout presets, web cam, microphone, volume and hang up" style="height: 420px; width: auto; border-radius: 10px; display: block"><figcaption><b>Extended</b></figcaption></figure>
+<figure style="flex: 1 1 420px; min-width: 0"><img src="/assets/53cb69d2bfca00577eaf38a9fe035b4c.webp" alt="The interaction toolbox open beside the surgical feed during a call, with camera thumbnails along the bottom" style="width: 100%; height: auto; border-radius: 10px; display: block"><figcaption style="max-width: none"><b>In action</b></figcaption></figure>
 </div>
 </div>
 </section>
@@ -164,7 +208,7 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 <p class="body">Harvard Medical School surgeons unanimously chose the new one.</p>
 </div>
 <div class="cs-m">
-<figure class="stage" style="justify-content: center"><img src="/assets/img/mirror-laptop.webp" alt="The redesigned mirrOR interface on a laptop" style="width: 100%; max-width: 760px; height: auto; display: block"></figure>
+<figure class="stage" style="justify-content: center"><img src="/assets/9c3af7ca486f7b276e05f8fd5068c71c.webp" alt="The redesigned mirrOR interface on a laptop" style="width: 100%; max-width: 760px; height: auto; display: block"></figure>
 </div>
 </section>
 </div>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kim Sum Studio Academy</title>
+<meta name="description" content="Kim Sum Studio Academy: design thinking workshops for young people and university applicants.">
+
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:title" content="Kim Sum Studio Academy">
+<meta property="og:description" content="Kim Sum Studio Academy: design thinking workshops for young people and university applicants.">
+<meta property="og:image" content="https://kimsum.studio/assets/og-image.png">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&amp;display=swap">
+<style>
+@font-face{font-family:"NEXT ART";src:url(/assets/3cab5cb697eb12c7f403fc4a6bb69661.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/fe0449f004b0629fd08c79ea54c9bdfe.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/39abfb748065a67a415fa7953491a609.woff2) format("woff2");font-weight:700;font-display:swap}
+body{margin:0;background:#FFFFFF}
+a{color:#111111}a:hover{color:#B30505}
+.kss{font-family:Avenir,"Avenir Next","Nunito Sans","Helvetica Neue",Arial,sans-serif;color:#111111;background:#FFFFFF;-webkit-font-smoothing:antialiased}
+.disp{font-family:"NEXT ART",Avenir,"Avenir Next",sans-serif}
+.kss a:focus-visible{outline:2px solid #B30505;outline-offset:4px;border-radius:2px}
+.wrap{padding-inline:clamp(24px,5.5vw,80px)}
+.navlink{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:16px;font-weight:600;color:#111111;transition:color .2s ease}
+.navlink:hover{color:#B30505}
+.navlink[aria-current="page"]{color:#B30505}
+.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px 48px;padding-top:48px;border-top:1px solid #E6E6E6}
+.row-h{grid-column:span 4}
+.row-b{grid-column:span 8}
+.cs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px 48px;align-items:start;padding-top:56px;border-top:1px solid #E6E6E6}
+.cs-t{grid-column:span 4;display:flex;flex-direction:column;gap:16px}
+.cs-m{grid-column:5 / -1;min-width:0}
+@media (max-width:860px){.hero>*{grid-column:1 / -1!important}}
+.cs-full .cs-t{grid-column:1 / span 8}
+.cs-full .cs-m{grid-column:1 / -1}
+.eyebrow{margin:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#B30505;font-weight:600}
+.cs h2{margin:0;font-size:32px;line-height:1.15;font-weight:600;color:#111111}
+.cs .body{margin:0;font-size:17px;line-height:1.65;color:#262626}
+.stage{background:#F4F3F1;border-radius:20px;padding:40px;display:flex;justify-content:center;align-items:flex-start;gap:24px;flex-wrap:wrap;margin:0}
+.stage figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.stage figcaption{font-size:14px;line-height:1.45;color:#404040;max-width:150px}
+.stage figcaption b{display:block;color:#111111;font-weight:600}
+.phone{width:150px;max-width:100%;height:auto;border-radius:18px;border:1px solid #DADADA;display:block}
+.shot{width:100%;height:auto;border-radius:12px;display:block}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cards4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cards5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.card2{background:#F4F3F1;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.card2 .n{margin:0;font-size:15px;font-weight:700;color:#B30505}
+.card2 h3{margin:0;font-size:18px;line-height:1.3;font-weight:600;color:#111111}
+.card2 p{margin:0;font-size:15px;line-height:1.55;color:#404040}
+.card2 .big{margin:0 0 8px;font-size:56px;line-height:1;font-weight:700;color:#B30505}
+.win{display:inline-block;margin-top:4px;padding:3px 10px;border-radius:999px;background:#B30505;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.04em}
+@media (max-width:860px){.row-h,.row-b{grid-column:1 / -1}
+.cs{grid-template-columns:minmax(0,1fr)}
+.cs-t,.cs-m,.cs-full .cs-t,.cs-full .cs-m{grid-column:1 / -1}
+.cards,.cards4,.cards5{grid-template-columns:minmax(0,1fr)}
+main h1.disp{font-size:clamp(34px,9vw,64px)!important}}
+.ph{background:#F4F3F1;border-radius:16px;display:flex;align-items:flex-end;padding:20px;box-sizing:border-box;font-size:13px;color:#595959}
+.tagline{margin:0;font-size:14px;color:#595959}
+.soon{display:inline-block;align-self:flex-start;padding:3px 10px;border-radius:999px;border:1px solid #B30505;color:#B30505;font-size:12px;font-weight:600;letter-spacing:.04em}
+.cta{display:inline-flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;font-size:28px;font-weight:600;color:#B30505}
+.cta:hover{color:#111111}
+.dl{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;min-height:44px;padding:10px 20px;border:1px solid #111111;border-radius:999px;text-decoration:none;font-size:15px;font-weight:600;color:#111111;transition:background-color .2s ease,color .2s ease}
+.dl:hover{background:#111111;color:#FFFFFF}
+</style>
+<style>@media (max-width:860px){.row,.hero,.flowbox,.cs,.split{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}.row>*,.hero>*,.flowbox>*,.cs>*,.split>*{grid-column:1 / -1!important}.cta{font-size:22px!important;flex-wrap:wrap}img,video{max-width:100%}.cards{grid-template-columns:minmax(0,1fr)!important}.card2 .big{font-size:44px!important}a.disp[href^="mailto"]{font-size:24px!important;overflow-wrap:anywhere}}</style>
+</head>
+<body>
+<div class="kss" style="min-height: 100vh; display: flex; flex-direction: column">
+<header class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid #E6E6E6">
+<a href="/" aria-label="Kim Sum Studio, home" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #111111">
+<span class="disp" style="display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase"><span>Kim Sum</span><img src="/assets/a94264aa966d2b53896991518e3af85b.webp" alt="" style="width: 30px; height: 30px; object-fit: contain"><span>Studio</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; gap: 32px">
+<a class="navlink disp" href="/projects/">Projects</a>
+<a class="navlink disp" href="/academy/" aria-current="page">Academy</a>
+<a class="navlink disp" href="/about/">About</a>
+</nav>
+</header>
+<main class="wrap" style="flex: 1; width: 100%; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding-top: 112px; padding-bottom: 144px; display: flex; flex-direction: column; gap: 80px">
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px 48px; align-items: end" class="hero">
+<div style="grid-column: span 7; display: flex; flex-direction: column; gap: 28px; min-width: 0">
+<p class="eyebrow">Kim Sum Studio Academy</p>
+<h1 class="disp" style="margin: 0; font-size: 64px; line-height: 1.05; font-weight: 600; letter-spacing: -0.015em">From the studio to the classroom, and back again</h1>
+<p style="margin: 0; font-size: 22px; line-height: 1.55; color: #262626; max-width: 640px">Design thinking workshops for young people and university applicants. Students work through the same process I use with product teams, opening a door to careers in tech and design.</p>
+</div>
+<figure style="grid-column: 8 / -1; margin: 0"><img src="/assets/69d099d01d06ab4801b8ee1c12279e72.webp" alt="A student’s hand-drawn app sketch on a workshop worksheet: a pink splash screen, a grid of shoes with prices, a product page with sizes and a delivery tracking map" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block"></figure>
+</div>
+<section class="cs cs-full" aria-labelledby="a-why">
+<div class="cs-t">
+<p class="eyebrow">Why the studio runs an Academy</p>
+<h2 id="a-why" class="disp">One set of skills, two rooms</h2>
+<p class="body">Facilitation sits at the heart of the studio’s consultancy work. The Academy takes those same methods into classrooms.</p>
+</div>
+<div class="cs-m cards" style="grid-template-columns: repeat(2, minmax(0, 1fr))">
+<div class="card2"><p class="n disp">In the studio</p><h3>Workshops that move teams forward</h3><p>Design sprints with product teams, from a five-day sprint that started an AR game on its six-week journey from concept to launch, to research sessions on busy trade show floors.</p></div>
+<div class="card2"><p class="n disp">In the classroom</p><h3>Design thinking, step by step</h3><p>Students are walked through each stage of design thinking (empathise, define, ideate, prototype and test) as they research a real problem and design an app to solve it.</p></div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="a-prog">
+<div class="cs-t">
+<p class="eyebrow">School services</p>
+<h2 id="a-prog" class="disp">Sessions for every stage</h2>
+<p class="body">From a single careers talk to a term-long programme. All sessions are paper-based, with worksheets and materials provided, and can be adapted to your year groups and learning objectives.</p>
+<a class="dl" href="/assets/3d106b9b0a88cf118844515325d8a193.pdf" download="Kim-Sum-Studio-Academy-School-Services.pdf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"></path><path d="M6 10l6 6 6-6"></path><path d="M4 20h16"></path></svg>Download school services (PDF, 105 KB)</a>
+</div>
+<div class="cs-m cards">
+<div class="card2"><p class="tagline">Up to 1 hour · any group size</p><h3>Careers Talk</h3><p>What UX and product design are, the roles behind the apps students use every day, and the subjects, courses and pathways that lead there, including AI and the future of tech careers.</p></div>
+<div class="card2"><p class="tagline">1 hour · up to 30 students</p><h3>Design Sprint Taster</h3><p>A fast, hands-on run through design thinking: interview, define the problem, sketch an app and pitch it in 60 seconds.</p></div>
+<div class="card2"><p class="tagline">1 hour 50 minutes · up to 30 students</p><h3>Design Sprint Extended</h3><p>The full sprint, with affinity mapping, “How Might We…?” ideation, a named app with key features, and structured feedback on every pitch.</p></div>
+<div class="card2"><p class="tagline">4–6 sessions across a term</p><h3>Bespoke Workshop Series</h3><p>One phase of design thinking per session, ending with a fully developed concept for university or college portfolios. Works as an after-school club, with Figma prototyping where computers are available.</p></div>
+<div class="card2"><p class="tagline">Half day or twilight session</p><h3>Design Sprint Facilitator Training</h3><p>Teachers experience the sprint, then learn to run it themselves, with a full set of reusable materials and no ongoing cost.</p></div>
+<div class="card2"><span class="soon">Coming soon</span><h3>AI-augmented product design</h3><p>A self-study course for adults on designing digital products with AI tools.</p></div>
+</div>
+</section>
+<section class="cs" aria-labelledby="a-boot">
+<div class="cs-t">
+<p class="eyebrow">App Design Bootcamp</p>
+<h2 id="a-boot" class="disp">Turn your idea into a real product</h2>
+<p class="body">A bootcamp that takes students from a hand-drawn sketch to a polished, clickable app design, the same journey real product teams follow.</p>
+</div>
+<figure class="cs-m" style="margin: 0"><img src="/assets/d88d89d523f8a96308aa9c6c843d2f98.webp" alt="App Design Bootcamp: a hand-drawn wireframe turning into a finished app screen, with the line ‘Turn your idea… into a real product!’" style="width: 100%; height: auto; border-radius: 16px; display: block"></figure>
+</section>
+<figure class="cs cs-full" style="margin: 0">
+<div class="cs-t"><p class="eyebrow">What students are saying</p></div>
+<div class="cs-m" style="display: flex; flex-direction: column; gap: 20px">
+<blockquote class="disp" style="margin: 0; padding-left: 24px; border-left: 3px solid #B30505; font-size: clamp(24px, 3vw, 38px); line-height: 1.3; color: #111111; max-width: 1050px">“I presented my [bootcamp] project at my admissions interviews. This gave me the confidence to talk through my design decisions, and I ended up with three offers from universities, including two unconditional. I am now studying Product Design at my first choice.”</blockquote>
+<figcaption style="padding-left: 27px; font-size: 16px; color: #404040"><strong style="color: #111111">Katya</strong>, undergraduate student at the University of Sussex</figcaption>
+</div>
+</figure>
+<section class="cs cs-full" aria-labelledby="a-work">
+<div class="cs-t">
+<p class="eyebrow">Student work</p>
+<h2 id="a-work" class="disp">From interview to app idea in one session</h2>
+<p class="body">Sketches from a Year 10 workshop, where the brief was how people buy shoes online. Students named their apps, designed logos and sketched the key screens, from inclusive sizing to delivery tracking.</p>
+</div>
+<div class="cs-m" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<img src="/assets/09842e03eeefffecc822f2419c2e2bf2.webp" alt="Sketch of an app called Truzted, with screens for gender-neutral sizes 1 to 20, an AI-assisted fashion aesthetic picker and delivery" style="width: 100%; height: auto; border-radius: 12px; display: block">
+<img src="/assets/335d2dfa136e545fceadba8f005e9553.webp" alt="App name and logo worksheet for an app called SED with the tagline ‘Shoes for you’ and a code entry screen" style="width: 100%; height: auto; border-radius: 12px; display: block">
+<img src="/assets/3ed6dbc4977ff7d3965520da791b11b9.webp" alt="App name worksheet for ‘Better Shoe – better for your foot’, with a screen to scan your foot size" style="width: 100%; height: auto; border-radius: 12px; display: block">
+<img src="/assets/b52dc21419a486104ef5730c496835ac.webp" alt="Pencil sketch of an app called Tetris with a parcel tracking link and a map" style="width: 100%; height: auto; border-radius: 12px; display: block">
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="a-detail">
+<div class="cs-t">
+<p class="eyebrow">For schools</p>
+<h2 id="a-detail" class="disp">How this supports your careers programme</h2>
+</div>
+<div class="cs-m cards">
+<div class="card2"><h3>State schools</h3><p>Sessions help meet the Gatsby Benchmarks, especially Benchmark 4 (linking curriculum learning to careers) and Benchmark 5 (meaningful encounters with employers), delivered by a working designer. The Careers Talk also supports Benchmark 2.</p></div>
+<div class="card2"><h3>Independent schools</h3><p>Genuine super-curricular experience: a real brief, research with real users and a concept students can talk through at interview. Fits alongside careers fairs, EPQ projects and personal statement preparation.</p></div>
+<div class="card2"><h3>What we need from you</h3><p>A member of staff in the room (two for groups over 25), groups of up to four arranged in advance, confirmed numbers the day before, and tables plus a screen or projector.</p></div>
+</div>
+</section>
+<section class="cs" aria-labelledby="a-schools">
+<div class="cs-t">
+<p class="eyebrow">Schools</p>
+<h2 id="a-schools" class="disp">Where we’ve run workshops</h2>
+</div>
+<div class="cs-m" style="display: flex; flex-direction: column; gap: 24px">
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; font-size: 18px">
+<li style="padding: 14px 0; border-bottom: 1px solid #E6E6E6">Acland Burghley School</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #E6E6E6">Ark Globe Academy</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #E6E6E6">All Saints</li>
+</ul>
+</div>
+</section>
+<section class="cs" aria-labelledby="a-contact">
+<div class="cs-t">
+<p class="eyebrow">Book a workshop</p>
+<h2 id="a-contact" class="disp">Bring design to your school</h2>
+<p class="body">Get in touch for dates, formats and fees.</p>
+<a class="dl" href="/assets/3d106b9b0a88cf118844515325d8a193.pdf" download="Kim-Sum-Studio-Academy-School-Services.pdf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"></path><path d="M6 10l6 6 6-6"></path><path d="M4 20h16"></path></svg>Download school services (PDF, 105 KB)</a>
+</div>
+<div class="cs-m" style="display: flex; align-items: center">
+<a class="cta disp" href="mailto:hello@kimsum.studio?subject=Kim%20Sum%20Studio%20Academy">hello@kimsum.studio<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+</div>
+</section>
+</main>
+<footer class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 28px; padding-bottom: 32px; border-top: 1px solid #E6E6E6; font-size: 14px; color: #595959">
+<p style="margin: 0">London · <a href="mailto:hello@kimsum.studio" style="color: #111111">hello@kimsum.studio</a></p>
+<p style="margin: 0">金心工作室 · Est. 2014</p>
+</footer>
+</div>
+
+</body>
+</html>

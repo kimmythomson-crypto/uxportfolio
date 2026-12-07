@@ -4,23 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FIBO AR Treasure Hunt — Kim Sum Studio</title>
-<meta name="description" content="A web-based AR treasure hunt built in a six-week design sprint for FIBO.">
-<link rel="canonical" href="https://kimsum.studio/projects/fibo-ar-treasure-hunt/">
-<meta property="og:type" content="website">
+<meta name="description" content="An AR treasure hunt at FIBO, Europe’s largest fitness show.">
+
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:title" content="FIBO AR Treasure Hunt — Kim Sum Studio">
-<meta property="og:description" content="A web-based AR treasure hunt built in a six-week design sprint for FIBO.">
-<meta property="og:url" content="https://kimsum.studio/projects/fibo-ar-treasure-hunt/">
-<meta property="og:image" content="https://kimsum.studio/assets/img/og.png">
-<meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:description" content="An AR treasure hunt at FIBO, Europe’s largest fitness show.">
+<meta property="og:image" content="https://kimsum.studio/assets/og-image.png">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&amp;display=swap">
 <style>
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-regular.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"NEXT ART";src:url(/assets/fonts/next-art-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/3cab5cb697eb12c7f403fc4a6bb69661.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/fe0449f004b0629fd08c79ea54c9bdfe.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"NEXT ART";src:url(/assets/39abfb748065a67a415fa7953491a609.woff2) format("woff2");font-weight:700;font-display:swap}
 body{margin:0;background:#FFFFFF}
 a{color:#111111}a:hover{color:#B30505}
 .kss{font-family:Avenir,"Avenir Next","Nunito Sans","Helvetica Neue",Arial,sans-serif;color:#111111;background:#FFFFFF;-webkit-font-smoothing:antialiased}
@@ -67,6 +64,17 @@ a{color:#111111}a:hover{color:#B30505}
 .phone{width:140px}
 main h1.disp{font-size:clamp(34px,9vw,60px)!important}
 }
+.ph{width:100%;height:auto;border-radius:16px;display:block}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0}
+.trio img{width:100%;aspect-ratio:1 / 1;object-fit:cover;border-radius:16px;display:block}
+.cap{margin:0;font-size:14px;line-height:1.5;color:#595959}
+.hmw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hmw div{background:#FFF6CC;border-radius:4px;padding:28px 24px;font-size:19px;line-height:1.4;color:#111111;box-shadow:0 6px 14px rgba(0,0,0,.06)}
+.pc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pc ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.55;color:#262626}
+.pc h3{margin:0 0 12px;font-size:18px;font-weight:600}
+.reflect{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:center;background:#F4F3F1;border-radius:20px;padding:48px}
+@media (max-width:860px){.trio,.hmw,.pc,.reflect{grid-template-columns:minmax(0,1fr)}.reflect{padding:28px}}
 .next{text-decoration:none;transition:color .2s ease}
 .next:hover{color:#B30505}
 @media (max-width:860px){
@@ -74,22 +82,18 @@ main h1.disp{font-size:clamp(34px,9vw,60px)!important}
 .split-a,.split-b{grid-column:1 / -1}
 .imgs{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:860px){
-.row,.split,.flowbox{grid-template-columns:minmax(0,1fr)}
-main h1.disp{font-size:clamp(34px,9vw,64px)!important;overflow-wrap:anywhere}
-main a.disp[href^="mailto"]{font-size:clamp(22px,6.5vw,32px)!important}
-ul.row-b{grid-template-columns:minmax(0,1fr)!important}
-}
 </style>
+<style>@media (max-width:860px){.row,.hero,.flowbox,.cs,.split{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}.row>*,.hero>*,.flowbox>*,.cs>*,.split>*{grid-column:1 / -1!important}.cta{font-size:22px!important;flex-wrap:wrap}img,video{max-width:100%}.cards{grid-template-columns:minmax(0,1fr)!important}.card2 .big{font-size:44px!important}a.disp[href^="mailto"]{font-size:24px!important;overflow-wrap:anywhere}}</style>
 </head>
 <body>
 <div class="kss" style="min-height: 100vh; display: flex; flex-direction: column">
 <header class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid #E6E6E6">
 <a href="/" aria-label="Kim Sum Studio, home" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #111111">
-<span class="disp" style="display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase"><span>Kim Sum</span><img src="/assets/img/seal.webp" alt="" style="width: 30px; height: 30px; object-fit: contain"><span>Studio</span></span>
+<span class="disp" style="display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase"><span>Kim Sum</span><img src="/assets/a94264aa966d2b53896991518e3af85b.webp" alt="" style="width: 30px; height: 30px; object-fit: contain"><span>Studio</span></span>
 </a>
 <nav aria-label="Main" style="display: flex; gap: 32px">
 <a class="navlink disp" href="/projects/" aria-current="page">Projects</a>
+<a class="navlink disp" href="/academy/">Academy</a>
 <a class="navlink disp" href="/about/">About</a>
 </nav>
 </header>
@@ -106,7 +110,7 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 <div style="display: flex; flex-direction: column; gap: 6px"><dt style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #595959">Focus</dt><dd style="margin: 0; font-size: 18px">AR · B2C</dd></div>
 </dl>
 <div class="split">
-<p class="split-a" style="margin: 0; font-size: 22px; line-height: 1.6; color: #262626">FIBO, one of Europe’s largest fitness shows, was struggling to draw footfall on its consumer days, so exhibitors weren’t buying stands for them. In a six-week design sprint, the team built a web-based AR treasure hunt: visitors scanned branded roll-ups across eight halls to collect 3D treasures and enter a prize draw. It was a fast, honest experiment, and its lessons on onboarding, prizes and scale shaped what came next.</p>
+<p class="split-a" style="margin: 0; font-size: 22px; line-height: 1.6; color: #262626">FIBO, one of Europe’s largest fitness shows, was struggling to draw footfall on its consumer days, so exhibitors weren’t buying stands for them. After a five-day design sprint, the team designed, built and launched a web-based AR treasure hunt in six weeks: visitors scanned branded roll-ups across eight halls to collect 3D treasures and enter a prize draw. It was a fast, honest experiment, and its lessons on onboarding, prizes and scale shaped what came next.</p>
 <div class="split-b" style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 2px solid #B30505">
 <p class="disp" style="margin: 0; font-size: 72px; line-height: 1; font-weight: 700; color: #B30505">1st</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #262626">AR gamification experience in the RX portfolio</p>
@@ -117,7 +121,7 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 <div class="cs-t">
 <p class="eyebrow">Context</p>
 <h2 id="b-context" class="disp">Europe’s largest fitness show</h2>
-<p class="body">FIBO runs for four days in Cologne: two trade days, then two consumer days over the weekend, with bodybuilding championships, fitness celebrities and HYROX alongside the stands.</p>
+<p class="body">FIBO runs for four days in Cologne: two trade days, then two consumer days over the weekend, with bodybuilding championships, fitness celebrities, HYROX and educational summits alongside the stands.</p>
 </div>
 <div class="cs-m">
 <div class="cards cards4">
@@ -128,15 +132,63 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 </div>
 </div>
 </section>
+<section class="cs cs-full" aria-labelledby="b-problem">
+<div class="cs-t">
+<p class="eyebrow">The problem</p>
+<h2 id="b-problem" class="disp">Busy trade days, quiet weekends</h2>
+<p class="body">Exhibitors were happy to buy stands for the two trade days, but not for the consumer weekend, because footfall was too low. Could a quick experiment change that?</p>
+</div>
+<div class="cs-m" style="display: flex; flex-direction: column; gap: 24px">
+<p class="disp" style="margin: 0; font-size: 20px; font-weight: 600">How might we…</p>
+<div class="hmw"><div>increase footfall on the consumer days?</div><div>engage a younger audience, under 45?</div><div>make sure consumer visitors come back next year?</div></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #262626"><b style="color: #B30505">Main constraint:</b> six weeks until the show.</p>
+</div>
+</section>
 <section class="cs" aria-labelledby="b-sprint">
 <div class="cs-t">
 <p class="eyebrow">Approach</p>
-<h2 id="b-sprint" class="disp">A six-week design sprint</h2>
-<p class="body">With six weeks from concept to launch, the event team, developers, a product manager and design worked it through in one room, so feasibility was settled as ideas came up.</p>
+<h2 id="b-sprint" class="disp">A five-day design sprint</h2>
+<p class="body">With only six weeks from concept to launch, the project started with a five-day design sprint. The event team, developers, a product manager and design worked it through in one room, so feasibility was settled as ideas came up.</p>
 <p class="body">An AR treasure hunt won. It suited an audience that was mostly under 45, used a new capability in the team, could scale to different prizes and opened the door to exhibitor partnerships.</p>
 </div>
 <div class="cs-m">
-<figure style="margin: 0"><img src="/assets/img/fibo-sprint-board.webp" alt="Sprint whiteboard covered in sketches of the game flow and sticky notes" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block"></figure>
+<div class="cards" style="grid-template-columns: repeat(2, minmax(0, 1fr))">
+<div class="card2"><p class="big disp">5 days</p><p>design sprint to find the solution</p></div>
+<div class="card2"><p class="big disp">6 weeks</p><p>from concept to launch at the show</p></div>
+</div>
+</div>
+</section>
+<section class="cs" aria-labelledby="b-comp">
+<div class="cs-t">
+<p class="eyebrow">Competitive analysis</p>
+<h2 id="b-comp" class="disp">The real competition was the show itself</h2>
+<p class="body">The challenge wasn’t other trade shows. It was FIBO’s own environment: eight huge halls packed with exhibitors, competitions, celebrities and product demos, and plenty of stands running their own games and giveaways.</p>
+</div>
+<div class="cs-m">
+<div class="trio"><img src="/assets/3b7179b6469409fd4df282a97897aae0.webp" alt="Visitors relaxing in pink-lit bubble chairs wearing LED face masks at an exhibitor stand"><img src="/assets/e1c5faa44eb4725475df9d2fc1c4f041.webp" alt="A visitor standing inside a giant gyroscope ring on the show floor"><img src="/assets/835067eaa2c47302b76e7331b28270a7.webp" alt="Visitors lying on inflatable loungers trying recovery compression boots"></div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="b-reach">
+<div class="cs-t">
+<p class="eyebrow">Getting people to play</p>
+<h2 id="b-reach" class="disp">Reaching visitors in the queue</h2>
+<p class="body">With no time for an email or marketing campaign, the game had to find its players on the day. Every visitor was handed a map at the entrance, and roll-up banners with QR codes stood in each hall, so anyone could start from any banner.</p>
+</div>
+<div class="cs-m" style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,3fr); gap: 16px; align-items: start">
+<img src="/assets/9376645c51c264226978e39b86ac3e93.webp" alt="Crowds queuing at the FIBO entrance under a large FIBO banner" style="width: 100%; aspect-ratio: 9 / 20; object-fit: cover; border-radius: 16px; display: block">
+<img src="/assets/0b34e84c357b9052d7e61c3aae3e92cd.webp" alt="The free-ticket hunt roll-up banner with instructions, QR code and hall map" style="width: 100%; aspect-ratio: 9 / 20; object-fit: cover; border-radius: 16px; display: block">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="/assets/0bd8af6794691419d0e5972617c31845.webp" alt="The FIBO site plan handed out at the entrance, marking treasure locations in each hall, with a QR code to start the game" class="ph"><figcaption class="cap">The site plan every visitor received at the entrance, with treasure spots marked in each hall.</figcaption></figure>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="b-journey">
+<div class="cs-t">
+<p class="eyebrow">Early iteration</p>
+<h2 id="b-journey" class="disp">Mapping the first user journey</h2>
+<p class="body">The first version was built around exhibitor stands: scan your visitor badge to register, then scan QR codes at participating stands to collect treasure and discounts, tracked on a scoreboard.</p>
+</div>
+<div class="cs-m" style="display: flex; flex-direction: column; gap: 12px">
+<img src="/assets/3331aa3421cf30f99b223ebe7da039ef.webp" alt="Six wireframes: a queue picking up maps, a visitor ticket QR code, an invitation to play, a QR code on an exhibitor stand, a spin-the-ball discount screen and a discount tracker" class="ph">
+<p class="cap">Pick up a map in the queue · Register with your badge · Opt in · Scan at a stand · Collect the treasure · Track it on the scoreboard</p>
 </div>
 </section>
 <section class="cs cs-full" aria-labelledby="b-play">
@@ -150,28 +202,101 @@ ul.row-b{grid-template-columns:minmax(0,1fr)!important}
 <li class="card2"><p class="n disp">02</p><h3>Start</h3><p>Scan the roll-up’s QR code to open the web app.</p></li>
 <li class="card2"><p class="n disp">03</p><h3>Register</h3><p>Pick a language and scan your FIBO badge.</p></li>
 <li class="card2"><p class="n disp">04</p><h3>Collect</h3><p>Scan the sports image to reveal an AR treasure, then collect it.</p></li>
-<li class="card2"><p class="n disp">05</p><h3>Hunt</h3><p>Use the hall map to find the rest. Finishers enter a draw for next year’s tickets.</p></li>
+<li class="card2"><p class="n disp">05</p><h3>Hunt</h3><p>Use the hall map to find the rest.</p></li>
 </ol>
-<div class="stage" style="align-items: flex-end">
-<img src="/assets/img/fibo-rollup.webp" alt="A FIBO treasure hunt roll-up banner standing in an exhibition hall" style="height: 360px; width: auto; max-width: 100%; border-radius: 12px; display: block">
-<img src="/assets/img/fibo-phone-ar.webp" alt="Phone screen showing a golden 3D athlete figure appearing over the roll-up, with a ‘Tap the object’ prompt" style="height: 360px; width: auto; display: block">
-<img src="/assets/img/fibo-phone-collection.webp" alt="Phone screen showing the treasure collection, 1 of 8 activities collected" style="height: 360px; width: auto; display: block">
-<img src="/assets/img/fibo-phone-trophy.webp" alt="Phone screen congratulating the player with a trophy and a button to enter the ticket lottery" style="height: 360px; width: auto; display: block">
-</div>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><div class="stage"><img src="/assets/38c381fa8ea0a451ce45ddc70058bb7d.webp" alt="Four onboarding screens: choose English or German, the free ticket hunt intro, how to play, and scanning your visitor badge" style="width: 100%; max-width: 820px; height: auto; display: block"></div><figcaption class="cap">Onboarding: language, intro, how to play, then scan your badge.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><div class="stage" style="align-items: flex-end">
+<img src="/assets/b3f92aa01e10e5836d0646dd5e8fa4b7.webp" alt="A FIBO treasure hunt roll-up banner standing in an exhibition hall" style="height: 360px; width: auto; max-width: 100%; border-radius: 12px; display: block">
+<img src="/assets/737507694538d95b051e22ad20dd2761.webp" alt="Phone screen showing a golden 3D athlete figure appearing over the roll-up, with a ‘Tap the object’ prompt" style="height: 360px; width: auto; display: block">
+<img src="/assets/94559cfb333cb3fb4a06bb98b457dcd1.webp" alt="Phone screen showing the treasure collection, 1 of 8 activities collected" style="height: 360px; width: auto; display: block">
+</div><figcaption class="cap">Playing: find a roll-up, tap the AR object, watch your collection grow.</figcaption></figure>
 </div>
 </section>
 <section class="cs" aria-labelledby="b-tech">
 <div class="cs-t">
 <p class="eyebrow">Under the hood</p>
 <h2 id="b-tech" class="disp">Eight pairs of images</h2>
-<p class="body">Each treasure paired a scannable trigger image, working like a QR code, with a 3D AR object. Triggers needed clear silhouettes to scan reliably, which took a lot of trial and error.</p>
-<p class="body">Most ready-made 3D models were too detailed to run smoothly on phones, so the team settled on lighter, sports-themed models.</p>
+<p class="body">Each treasure paired a scannable trigger image, working like a QR code, with a 3D AR object. Triggers needed clear silhouettes to scan reliably, and had to pair logically with their object, which took a lot of trial and error.</p>
+<p class="body">Most ready-made 3D models were too detailed to run smoothly on phones, so the team used lightweight GLTF models and settled on sports themes rather than pure fitness.</p>
 </div>
-<div class="cs-m">
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="/assets/img/fibo-rollup-hall.webp" alt="A FIBO roll-up on the show floor beside an exhibitor stand, with trigger images, a QR code and the hall map" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block"><figcaption style="font-size: 14px; line-height: 1.5; color: #595959">A roll-up on the show floor: trigger images, QR code and hall map in one place.</figcaption></figure>
+<div class="cs-m" style="display: flex; flex-direction: column; gap: 24px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><div class="stage" style="align-items: center; gap: 32px">
+<img src="/assets/91576e9718817865c1b522e491750a0b.webp" alt="Trigger image: a colourful paint-splash skateboarder" style="width: 180px; height: auto; border-radius: 8px; display: block">
+<span aria-hidden="true" style="font-size: 32px; color: #B30505">→</span>
+<img src="/assets/3df44d55b0f9fe22bf278c42533b53c9.webp" alt="The matching AR object: a gold 3D skateboarder" style="width: 110px; height: auto; display: block">
+<span aria-hidden="true" style="font-size: 32px; color: #B30505">→</span>
+<img src="/assets/60a8a59441ce00ef7d57f67fc3f3e49b.webp" alt="Phone screen showing the gold skateboarder appearing over the trigger image on a roll-up" style="height: 320px; width: auto; border-radius: 14px; display: block">
+</div><figcaption class="cap">Trigger image, AR object, and how it looked on a phone when scanned.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="/assets/860d4c47806e54288b1a9ee5cf53c930.webp" alt="A FIBO roll-up on the show floor beside an exhibitor stand, with trigger images, a QR code and the hall map" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block"><figcaption class="cap">A roll-up on the show floor: trigger images, QR code and hall map in one place.</figcaption></figure>
 </div>
 </section>
+<section class="cs" aria-labelledby="b-prize">
+<div class="cs-t">
+<p class="eyebrow">Completion</p>
+<h2 id="b-prize" class="disp">The prize</h2>
+<p class="body">Players who collected all eight treasures were entered into a lottery for free tickets to next year’s show, and every participant received discount codes for future attendance.</p>
 </div>
+<div class="cs-m">
+<div class="stage"><img src="/assets/25b2f0fb614416c9497f7a4dea03ee28.webp" alt="Three completion screens: all 8 of 8 activities collected, a congratulations screen with a gold trophy, and an email form to enter the ticket lottery" style="width: 100%; max-width: 700px; height: auto; display: block"></div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="b-results">
+<div class="cs-t">
+<p class="eyebrow">Results</p>
+<h2 id="b-results" class="disp">An honest result</h2>
+<p class="body">Take-up was small and most players stopped early. Players enjoyed the game itself, but getting started and finishing were too hard.</p>
+</div>
+<div class="cs-m" style="display: flex; flex-direction: column; gap: 24px">
+<div class="cards">
+<div class="card2"><p class="big disp">&lt;100</p><p>unique players</p></div>
+<div class="card2"><p class="big disp">90%</p><p>dropped off after the first treasure</p></div>
+<div class="card2"><p class="big disp">7</p><p>players completed the game</p></div>
+</div>
+<div class="pc">
+<div class="card2"><h3>What worked</h3><ul><li>The game looked attractive.</li><li>The AR treasures appealed to players, who found them fun to collect.</li><li>Seeing others play inspired more people to join in.</li></ul></div>
+<div class="card2"><h3>What didn’t</h3><ul><li>The three-step onboarding was confusing, and many players abandoned it.</li><li>The prize wasn’t clearly communicated.</li><li>The roll-ups were spread too far apart, so finishing in two days was almost impossible.</li></ul></div>
+</div>
+</div>
+</section>
+<section class="cs" aria-labelledby="b-lessons">
+<div class="cs-t">
+<p class="eyebrow">Lessons learned</p>
+<h2 id="b-lessons" class="disp">Everything at FIBO is a distraction</h2>
+<p class="body">The size of the show made it overwhelming. Exhibitors ran their own QR code promotions, competitions and prizes, and some stands even displayed roll-ups that looked like ours.</p>
+</div>
+<div class="cs-m">
+<div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 16px">
+<img src="/assets/b786e2bfc0c4795dcbc57669feb30c05.webp" alt="A packed crowd with raised hands at a stage giveaway" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; display: block">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="/assets/2ff60caae29cbead31668be1def7c389.webp" alt="An exhibitor stand with its own look-alike roll-up banner and QR code" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; display: block"><figcaption class="cap">Some stands displayed similar-looking roll-ups with QR codes.</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="cs cs-full" aria-labelledby="b-next">
+<div class="cs-t">
+<p class="eyebrow">Next time</p>
+<h2 id="b-next" class="disp">What I’d do differently</h2>
+</div>
+<div class="cs-m">
+<ol class="cards" style="list-style: none; margin: 0; padding: 0">
+<li class="card2"><p class="n disp">01</p><h3>Fewer treasures</h3><p>A shorter hunt that people can actually finish.</p></li>
+<li class="card2"><p class="n disp">02</p><h3>Fewer halls</h3><p>Keep the hunt to two or three halls.</p></li>
+<li class="card2"><p class="n disp">03</p><h3>Smoother onboarding</h3><p>Get players to their first treasure faster.</p></li>
+<li class="card2"><p class="n disp">04</p><h3>Better prizes</h3><p>Clearly defined, more appealing prizes.</p></li>
+<li class="card2"><p class="n disp">05</p><h3>Exhibitor partners</h3><p>Let exhibitors add their own prizes and treasures, so it works for visitors and exhibitors.</p></li>
+<li class="card2"><p class="n disp">06</p><h3>Marketing up front</h3><p>A campaign with plenty of time before the show.</p></li>
+</ol>
+</div>
+</section>
+<section class="reflect" aria-labelledby="b-why">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p class="eyebrow">Reflection</p>
+<h2 id="b-why" class="disp" style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 600">So why is it in my portfolio?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #262626">I’m immensely proud of what we achieved in such a short time. We went from concept to launch in six weeks, using technology we had never used before. The leap to make it a success isn’t huge, and it gave me the confidence to try new technology again. With the right team, you can achieve almost anything.</p>
+</div>
+<img src="/assets/42b16c52d8ba9c006ff451ff4133096a.webp" alt="Kimmy smiling beside a FIBO free-ticket hunt roll-up at the show" style="width: 100%; height: auto; border-radius: 16px; display: block">
+</section>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #404040">This project features in RX Global’s article <a href="https://rxglobal.com/celebrating-women-event-tech" target="_blank" rel="noopener noreferrer" style="color: #111111">Celebrating women in event tech<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)"> (opens in a new tab)</span></a>.</p>
 <a class="next" href="/projects/fuel-card-launch/" style="display: flex; flex-direction: column; gap: 8px; padding-top: 40px; border-top: 1px solid #E6E6E6; color: #111111">
 <span style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #595959">Next project</span>
 <span class="disp" style="font-size: 32px; font-weight: 600">01 — Fuel Card Launch →</span>
